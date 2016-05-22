@@ -1,4 +1,4 @@
 Welcome to the cordova-non-renewing-subscription wiki!
 
-- [iOS Screenshot]
-- [Android Screenshot]
+- [iOS Screenshot](ios-screenshot)
+- [Android Screenshot](android-screenshot)
